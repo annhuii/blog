@@ -13,3 +13,82 @@
   font-size: 1.2rem !important;
   font-weight: 600;
 }
+
+/* Comments */
+.blog-comments {
+  margin-top: 56px;
+  padding-top: 24px;
+  border-top: 1px solid var(--border);
+}
+
+.blog-comments h3 {
+  margin-bottom: 20px;
+}
+
+.blog-comment {
+  margin-bottom: 24px;
+}
+
+.blog-comment-meta {
+  font-size: 0.9rem;
+  color: var(--secondary);
+  margin-bottom: 6px;
+}
+
+.blog-comment-meta strong {
+  color: var(--primary);
+}
+
+.blog-comment-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.blog-comment-row {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.blog-comment-row input {
+  flex: 1 1 200px;
+}
+
+.blog-comment-form input,
+.blog-comment-form textarea {
+  font: inherit;
+  font-size: 0.95rem;
+  padding: 10px 12px;
+  color: var(--primary);
+  background: var(--entry);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+}
+
+.blog-comment-form textarea {
+  resize: vertical;
+}
+
+.blog-comment-form button {
+  align-self: flex-start;
+  font: inherit;
+  font-size: 0.95rem;
+  padding: 8px 18px;
+  color: var(--theme);
+  background: var(--primary);
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.blog-comment-form button:disabled {
+  opacity: 0.6;
+}
+
+.blog-comment-note {
+  font-size: 0.85rem;
+  color: var(--secondary);
+  margin: 0;
+}

@@ -1,0 +1,18 @@
+# HOW TO APPROVE A COMMENT
+#
+# 1. In this folder (data/comments), create a file named after the post's
+#    file, ending in .yaml. Examples:
+#      heart-attack.yaml
+#      how-i-use-an-ambient-scribe.yaml
+#      Generalist-AI-as-second-opinion.yaml
+#
+# 2. Paste a block like the one below for each approved comment.
+#    Keep the spacing exactly as shown. No quotes needed.
+#
+# - name: Jane Tan
+#   date: 2026-11-29
+#   comment: |
+#     Paste the comment text here, indented by four spaces.
+#     It can run over several lines.
+#
+# 3. For a second comment on the same post, add another block underneath.

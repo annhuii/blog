@@ -1,14 +1,53 @@
-{{- with site.Params.cusdisAppId }}
-<section class="comments" style="margin-top: 48px;">
+{{- $approved := index (site.Data.comments | default dict) .File.ContentBaseName }}
+{{- $formId := site.Params.formspreeId }}
+{{- if or $approved $formId }}
+<section class="blog-comments">
   <h3>Comments</h3>
-  <div id="cusdis_thread"
-    data-host="https://cusdis.com"
-    data-app-id="{{ . }}"
-    data-page-id="{{ $.File.UniqueID }}"
-    data-page-url="{{ $.Permalink }}"
-    data-page-title="{{ $.Title }}"
-    data-theme="auto"
-  ></div>
-  <script async defer src="https://cusdis.com/js/cusdis.es.js"></script>
+
+  {{- range $approved }}
+  <div class="blog-comment">
+    <div class="blog-comment-meta">
+      <strong>{{ .name }}</strong>{{ with .date }} · {{ time.Format "January 2, 2006" . }}{{ end }}
+    </div>
+    <div class="blog-comment-body">{{ .comment | markdownify }}</div>
+  </div>
+  {{- end }}
+
+  {{- with $formId }}
+  <form class="blog-comment-form" action="https://formspree.io/f/{{ . }}" method="POST">
+    <input type="hidden" name="post" value="{{ $.Title }}">
+    <input type="hidden" name="url" value="{{ $.Permalink }}">
+    <input type="hidden" name="_subject" value="New comment on: {{ $.Title }}">
+    <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
+    <div class="blog-comment-row">
+      <input type="text" name="name" placeholder="Name" required>
+      <input type="email" name="email" placeholder="Email (not shown publicly)" required>
+    </div>
+    <textarea name="comment" rows="5" placeholder="Your comment" required></textarea>
+    <button type="submit">Submit comment</button>
+    <p class="blog-comment-note">Comments appear once approved.</p>
+  </form>
+  <script>
+    (function () {
+      var form = document.currentScript.previousElementSibling;
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        var btn = form.querySelector('button');
+        btn.disabled = true;
+        btn.textContent = 'Sending…';
+        fetch(form.action, {
+          method: 'POST',
+          body: new FormData(form),
+          headers: { Accept: 'application/json' }
+        }).then(function (r) {
+          if (!r.ok) throw new Error();
+          form.innerHTML = '<p class="blog-comment-note">Thank you! Your comment will appear once it has been approved.</p>';
+        }).catch(function () {
+          form.submit(); // fall back to Formspree's own page
+        });
+      });
+    })();
+  </script>
+  {{- end }}
 </section>
 {{- end }}

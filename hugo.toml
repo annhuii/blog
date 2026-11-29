@@ -7,8 +7,8 @@ buildPast = true
 
 [params]
   comments = true
-  # Paste your Cusdis App ID between the quotes to switch comments on
-  cusdisAppId = ''
+  # Paste your Formspree form ID between the quotes to switch the comment form on
+  formspreeId = ''
 
 [[menu.main]]
   name = "annhuiching.com"
