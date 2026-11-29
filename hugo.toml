@@ -8,11 +8,9 @@ buildPast = true
 [params]
   comments = true
   # Paste your Formspree form ID between the quotes to switch the comment form on
-  formspreeId = ''
+  formspreeId = 'mnpdylbb'
 
 [[menu.main]]
   name = "annhuiching.com"
   url = "https://annhuiching.com"
   weight = 10
-
-  formspreeId = 'mnpdylbb'
