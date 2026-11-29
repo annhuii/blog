@@ -1,0 +1,14 @@
+{{- with site.Params.cusdisAppId }}
+<section class="comments" style="margin-top: 48px;">
+  <h3>Comments</h3>
+  <div id="cusdis_thread"
+    data-host="https://cusdis.com"
+    data-app-id="{{ . }}"
+    data-page-id="{{ $.File.UniqueID }}"
+    data-page-url="{{ $.Permalink }}"
+    data-page-title="{{ $.Title }}"
+    data-theme="auto"
+  ></div>
+  <script async defer src="https://cusdis.com/js/cusdis.es.js"></script>
+</section>
+{{- end }}

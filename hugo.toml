@@ -2,9 +2,15 @@ baseURL = 'https://blog.annhuiching.com/'
 locale = 'en-us'
 title = 'Blog'
 theme = 'PaperMod'
+buildFuture = true
+buildPast = true
+
+[params]
+  comments = true
+  # Paste your Cusdis App ID between the quotes to switch comments on
+  cusdisAppId = ''
+
 [[menu.main]]
   name = "annhuiching.com"
   url = "https://annhuiching.com"
   weight = 10
-buildFuture = true
-buildPast = true
