@@ -3,7 +3,7 @@ date = '2026-11-29'
 draft = false
 title = 'Orphan Drug Act as Geographic Arbitrage'
 description = "Rare in US, Common Elsewhere: Nasopharyngeal Carcinoma and Coherus Oncology as Case Study"
-summary = "diseases rare in the US but common elsewhere as an undervalued opportunity: the case of toripalimab in nasopharyngeal carcinoma"
+summary = "diseases rare in the US but common elsewhere as an undervalued opportunity: the case of Toripalimab in nasopharyngeal carcinoma"
 +++
 
 In Singapore, and I suspect for most of the ROW, the US is assumed to be the primary market for biotech. Consequently, indications whereby there is no clear US need are deprioritised. Yet, I wonder if the conflation of physical and financial market masks an undervalued opportunity for diseases rare in the US, but common ROW. The Orphan Drug Act incentivizes the development of treatments for rare diseases affecting fewer than 200,000 people in the US by raising the ROI of drug development on typically unsexy diseases. Diseases that are rare in the US but common in the rest of the world could benefit from larger patient pools for trials and commercial demand, and biotechs can focus on conditions that are prevalent in their home populations.
