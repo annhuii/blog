@@ -8,7 +8,7 @@ summary = "how Roche turned a post-patent biologic into a must-stock item at eve
 
 CAR-T's push into autoimmune disease looks shaky. On August 24, Novartis [paused all eight of its autoimmune trials](https://www.fiercebiotech.com/biotech/novartis-bristol-myers-squibb-halt-car-t-cell-trials-due-immune-events) of rap-cel (rapcabtagene autoleucel), its CD19 CAR-T, after three patients died from immune effector cell-associated hemophagocytic syndrome (IEC-HS). Around the same time, BMS paused enrollment in its autoimmune trials of zola-cel, another CD19 CAR-T, citing "transient and reversible inflammatory events." IEC-HS is rare, often fatal, and has no approved treatment, so everything doctors use for it is off-label.
 
-That raises two questions. First, would a safe, proven way to treat or prevent IEC-HS restore confidence in CAR-T for autoimmune disease? There is a precedent that says it might: CAR-T in oncology was not derailed by cytokine release syndrome (CRS), another immune effector cell (IEC) toxicity, partly because there was a drug for it. Second, and this is what this post is about: is there money in being that drug?
+That raises two questions. First, would a safe, proven way to treat or prevent IEC-HS restore confidence in CAR-T for autoimmune disease? There is a precedent that says it might: CAR-T in oncology was not derailed by cytokine release syndrome (CRS), another immune effector cell (IEC) toxicity, partly because there was a drug for it. Second, is there money in being that drug?
 
 ## The tocilizumab playbook
 
