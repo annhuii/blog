@@ -1,4 +1,4 @@
-{{- $approved := index (site.Data.comments | default dict) .File.ContentBaseName }}
+{{- $approved := index (hugo.Data.comments | default dict) .File.ContentBaseName }}
 {{- $formId := site.Params.formspreeId }}
 {{- if or $approved $formId }}
 <section class="blog-comments">
