@@ -15,7 +15,7 @@ buildPast = true
 # The column on the left of the blog
 [params.sidebar]
   name = "Ann-Hui Ching"
-  subscribeText = "I write occasionally about medicine, biotech and AI. Leave your email to hear when I publish a new post."
+  subscribeText = "I write occasionally about medicine, biotech and tech. Leave your email to hear when I publish a new post."
   # Your Buttondown username. The subscribe box stays hidden while this is empty
   buttondownUsername = 'ann_hui'
 
