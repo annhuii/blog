@@ -1,0 +1,13 @@
+{{- with site.Params.sidebar }}
+<aside class="blog-sidebar" aria-label="About this blog">
+  <p class="blog-sidebar-name">{{ .name }}</p>
+  {{- with .buttondownUsername }}
+  <form class="blog-subscribe" action="https://buttondown.com/api/emails/embed-subscribe/{{ . }}" method="post" target="_blank">
+    <label for="subscribe-email">{{ site.Params.sidebar.subscribeText }}</label>
+    <input type="email" name="email" id="subscribe-email" placeholder="Enter your email" autocomplete="email" required>
+    <input type="hidden" name="embed" value="1">
+    <button type="submit">Subscribe</button>
+  </form>
+  {{- end }}
+</aside>
+{{- end }}
